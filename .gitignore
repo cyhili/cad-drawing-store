@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+_smoke/
+测试/
+*.db
+*.db-wal
+*.db-shm
+*.log
+app_config.json
+.idea/
+.vscode/
+.codeartsdoer/
